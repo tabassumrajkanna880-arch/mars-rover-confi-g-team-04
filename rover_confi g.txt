@@ -1,5 +1,5 @@
 Project: Mars Rover
-Maximum Speed: 8 km/h
+Maximum Speed: 3 km/h
 Communication Range: 500 m
 Navigation Mode: Manual
 Camera Resolution: 720p
